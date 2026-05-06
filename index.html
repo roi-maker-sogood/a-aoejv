@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Activity 4 – Element Inspector</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #0d0f14;
+      font-family: Arial, Helvetica, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    /* Card container */
+    .profile-card {
+      background: #1a1d27;
+      border: 1px solid #2a2e40;
+      border-radius: 10px;
+      max-width: 360px;
+      overflow: hidden;
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+    }
+
+    /* Banner at the top of the card */
+    .card-banner {
+      height: 80px;
+      background: linear-gradient(135deg, #1e3a5f, #2d1b4e);
+    }
+
+    /* Card body that holds all content below the banner */
+    .card-body {
+      padding: 0 20px 20px;
+    }
+
+    /* Circular avatar */
+    .avatar {
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #00e5a0, #0095ff);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 26px;
+      font-weight: 800;
+      color: #000;
+      margin-top: -32px;
+      border: 3px solid #1a1d27;
+    }
+
+    /* Name text */
+    .name {
+      font-size: 18px;
+      font-weight: 800;
+      margin-top: 10px;
+      color: #ffffff;
+    }
+
+    /* Role text */
+    .role {
+      font-size: 13px;
+      color: #89b4fa;
+      margin-top: 2px;
+      font-family: monospace;
+    }
+
+    /* Bio paragraph */
+    .bio {
+      font-size: 13px;
+      color: #9399b2;
+      margin-top: 12px;
+      line-height: 1.6;
+    }
+
+    /* Tags container */
+    .tags {
+      display: flex;
+      gap: 7px;
+      flex-wrap: wrap;
+      margin-top: 14px;
+    }
+
+    /* Individual tag */
+    .tag {
+      background: #252837;
+      color: #cdd6f4;
+      font-size: 11px;
+      padding: 4px 10px;
+      border-radius: 20px;
+      font-family: monospace;
+    }
+
+    /* Follow button */
+    .follow-btn {
+      display: block;
+      width: 100%;
+      margin-top: 16px;
+      padding: 10px;
+      background: #00e5a0;
+      color: #000;
+      font-weight: 700;
+      font-size: 13px;
+      text-align: center;
+      border-radius: 6px;
+      cursor: pointer;
+      border: none;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Your output goes here -->
+  <div id="output"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
